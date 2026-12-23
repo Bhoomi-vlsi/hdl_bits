@@ -127,7 +127,7 @@ A comprehensive collection of synthesizable Verilog RTL designs and testbenches 
 | Gates and vectors | `gatesv` | Neighboring bit comparisons on a 4-bit vector |
 | Even longer vectors | `gatesv100` | Neighboring bit comparisons on a 100-bit vector |
 
-### Multiplexers (5 Problems)
+### Multiplexers (3 Problems)
 | Problem | Module Name | Description |
 | :--- | :--- | :--- |
 | 2-to-1 multiplexer | `mux2to1` | 1-bit 2-to-1 mux |
@@ -161,7 +161,7 @@ A comprehensive collection of synthesizable Verilog RTL designs and testbenches 
 
 ## 4. Circuits — Sequential Logic (49 Problems Covered)
 
-### Latches and Flip-Flops (18 Problems)
+### Latches and Flip-Flops (15 Problems)
 | Problem | Module Name | Description |
 | :--- | :--- | :--- |
 | D flip-flop | `dff` | Positive-edge-triggered 1-bit DFF |
@@ -169,7 +169,6 @@ A comprehensive collection of synthesizable Verilog RTL designs and testbenches 
 | DFF with reset | `dff8r` | 8-bit DFF with active-high synchronous reset |
 | DFF with reset value | `dff8p` | Negative-edge DFF resetting to `8'h34` |
 | DFF with asynchronous reset | `dff8ar` | 8-bit DFF with active-high asynchronous reset |
-| DFF with byte enable | `dff16e` | 16-bit DFF with active-low sync reset and byte enables |
 | D Latch | `Exams/m2014 q4a` | Level-sensitive transparent D latch |
 | DFF | `Exams/m2014 q4b` | DFF with asynchronous reset |
 | DFF | `Exams/m2014 q4c` | DFF with synchronous reset |
@@ -180,22 +179,16 @@ A comprehensive collection of synthesizable Verilog RTL designs and testbenches 
 | Create circuit from truth table | `Exams/ece241 2013 q7` | JK flip-flop behavioral implementation |
 | Detect an edge | `edgedetect` | 8-bit positive-edge detector |
 | Detect both edges | `edgedetect2` | 8-bit dual-edge detector |
-| Edge capture register | `edgecapture` | 32-bit sticky negative-edge capture register |
-| Dual-edge triggered flip-flop | `dualedge` | Synthesizable dual-edge DFF using two flip-flops |
 
-### Counters (8 Problems)
+### Counters (4 Problems)
 | Problem | Module Name | Description |
 | :--- | :--- | :--- |
 | Four-bit binary counter | `count15` | 4-bit free-running binary counter (0–15) |
 | Decade counter | `count10` | Modulo-10 BCD counter (0–9) |
 | Decade counter again | `count1to10` | Decade counter counting from 1 to 10 |
 | Slow decade counter | `countslow` | Decade counter with `slowena` clock enable |
-| Counter 1-12 | `Exams/ece241 2014 q7a` | 1-to-12 counter built around `count4` |
-| Counter 1000 | `Exams/ece241 2014 q7b` | 1 Hz pulse divider from 1 kHz clock using `bcdcount` |
-| 4-digit decimal counter | `countbcd` | 4-digit (0000–9999) BCD counter with carry enables |
-| 12-hour clock | `count_clock` | BCD 12-hour AM/PM clock (`hh:mm:ss`) |
 
-### Shift Registers (8 Problems Covered)
+### Shift Registers (7 Problems Covered)
 | Problem | Module Name | Description |
 | :--- | :--- | :--- |
 | 4-bit shift register | `shift4` | Right-shift register with async reset, load, and enable |
@@ -205,9 +198,8 @@ A comprehensive collection of synthesizable Verilog RTL designs and testbenches 
 | 3-bit LFSR | `Mt2015 lfsr` | 3-bit Fibonacci/Galois LFSR with load control |
 | 32-bit LFSR | `lfsr32` | 32-bit maximal-length Galois LFSR |
 | Shift register | `Exams/m2014 q4k` | 4-bit serial-in serial-out shift register |
-| Shift register | `Exams/2014 q4b` | 4-bit universal shift register using `MUXDFF` |
 
-### Finite State Machines (15 Problems Covered)
+### Finite State Machines (10 Problems Covered)
 | Problem | Module Name | Description |
 | :--- | :--- | :--- |
 | Simple FSM 1 (async reset) | `fsm1` | 2-state Moore machine with asynchronous reset |
@@ -220,11 +212,6 @@ A comprehensive collection of synthesizable Verilog RTL designs and testbenches 
 | Simple FSM 3 (sync reset) | `fsm3s` | Complete 4-state Moore FSM with sync reset |
 | Design a Mealy FSM | `Exams/ece241 2013 q8` | Overlapping `101` serial sequence detector |
 | Serial two's complementer (Mealy) | `Exams/ece241 2014 q5b` | LSB-first serial two's complementer |
-| Lemmings 1 | `lemmings1` | 2-state left/right walking controller |
-| Lemmings 2 | `lemmings2` | 4-state walking and falling controller |
-| Lemmings 3 | `lemmings3` | 6-state walking, falling, and digging controller |
-| Lemmings 4 | `lemmings4` | 7-state controller with 20-cycle fall splatter state |
-| One-hot FSM | `fsm_onehot` | 10-state one-hot next-state and output logic |
 
 ---
 
