@@ -7,7 +7,6 @@ A comprehensive collection of synthesizable Verilog RTL designs and testbenches 
 ## Repository Structure
 
 ```text
-├── Getting_Started/
 ├── Verilog_Language/
 │   ├── Basics/
 │   ├── Vectors/
