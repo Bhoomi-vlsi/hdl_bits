@@ -1,0 +1,23 @@
+module top_module ();
+    reg clk = 0;
+    reg reset;
+    reg t;
+    wire q;
+
+    always #5 clk = ~clk;
+
+    tff dut (
+        .clk   (clk),
+        .reset (reset),
+        .t     (t),
+        .q     (q)
+    );
+
+    initial begin
+        reset = 1'b0;
+        t     = 1'b0;
+        #3  reset = 1'b1;
+        #10 reset = 1'b0;
+        t     = 1'b1;
+    end
+endmodule
